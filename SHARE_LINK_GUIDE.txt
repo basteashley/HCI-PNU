@@ -1,0 +1,29 @@
+HOW TO MAKE A SHAREABLE LINK FOR THIS SYSTEM
+
+Important:
+This project is currently a static HTML/CSS/JS system. A file path like C:\Users\...\index.html only works on your own laptop. To send it to someone as a link, the folder must be uploaded/hosted online first.
+
+Recommended free option: GitHub Pages
+1. Create a GitHub repository.
+2. Upload the entire project folder contents, not just index.html.
+   Required folders/files include:
+   - index.html
+   - login.html
+   - admin.html
+   - student.html
+   - professor.html
+   - css/styles.css
+   - js folder
+   - assets folder
+3. Go to repository Settings > Pages.
+4. Under Build and deployment, choose Deploy from a branch.
+5. Choose the main branch and /root folder, then Save.
+6. GitHub will give you a public link similar to:
+   https://yourusername.github.io/repository-name/
+
+Alternative free options:
+- Netlify: drag and drop the full project folder.
+- Vercel: import the GitHub repository.
+
+Reminder:
+Because the system uses browser localStorage as a fake database, each browser/device will have its own saved records. It is not yet a real online database shared by all users.

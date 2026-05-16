@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Metadata makes the page responsive on laptops and phones. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Philippine Normal University Portal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="app scroll-page">
+      <header class="topbar" id="topbar"></header>
+
+      <section class="hero">
+        <div class="hero-card">
+          <span class="eyebrow">Public Gate / General Dashboard</span>
+
+          <h1>
+            One secured university portal for students, professors, and
+            administrators.
+          </h1>
+
+          <p class="hero-text">
+            This public page shows general information and announcements only.
+            To access private dashboards, users must log in using their official
+            ID and password.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="login.html">Login to Portal</a>
+            <a class="btn-soft" href="#enrollment">Apply for Enrollment</a>
+            <a class="btn" href="#announcements">View Announcements</a>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat-card">
+              <strong data-stat="students">0</strong>
+              <span>Students</span>
+            </div>
+
+            <div class="stat-card">
+              <strong data-stat="subjects">0</strong>
+              <span>Subjects</span>
+            </div>
+
+            <div class="stat-card">
+              <strong data-stat="announcements">0</strong>
+              <span>Announcements</span>
+            </div>
+
+            <div class="stat-card">
+              <strong data-stat="events">0</strong>
+              <span>Events</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card carousel-card">
+          <div class="carousel-frame" id="announcementCarousel"></div>
+        </div>
+      </section>
+
+      <section class="section panel" id="announcements">
+        <div class="section-head">
+          <div>
+            <span class="tag">Official Board</span>
+            <h2 class="mt">Latest Announcements</h2>
+          </div>
+
+          <p class="muted">
+            Images shown here can be uploaded by the admin without editing the
+            code.
+          </p>
+        </div>
+
+        <div class="list" id="publicAnnouncements"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <span class="tag">University Images</span>
+            <h2 class="mt">Temporary placeholders for your real photos.</h2>
+          </div>
+
+          <p class="muted">
+            Replace files inside the assets folder or upload carousel images
+            from the admin portal.
+          </p>
+        </div>
+
+        <div class="image-grid">
+          <article class="image-card">
+            <img src="assets/PNU_background.jpg" alt="Campus Background" />
+            <div>
+              <h3>Campus Background</h3>
+              <p class="muted">Put your main campus or landmark photo here.</p>
+            </div>
+          </article>
+
+          <article class="image-card">
+            <img src="assets/PNU_background.jpg" alt="College of Technology" />
+            <div>
+              <h3>College of Technology</h3>
+              <p class="muted">Placeholder for your college building.</p>
+            </div>
+          </article>
+
+          <article class="image-card">
+            <img src="assets/PNU_background.jpg" alt="College Programs" />
+            <div>
+              <h3>College Programs</h3>
+              <p class="muted">Placeholder for department or program photos.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section panel" id="enrollment">
+        <div class="section-head">
+          <div>
+            <span class="tag">Admissions</span>
+            <h2 class="mt">Online Enrollment Application</h2>
+          </div>
+
+          <p class="muted">
+            Submitted applications appear in the admin portal for approval.
+          </p>
+        </div>
+
+        <!-- EDITED: Fixed enrollment form.
+             Kept one auto-generated Student ID field.
+             Removed duplicate blank Student ID.
+             Removed Section because new enrollees do not have an assigned section yet. -->
+        <form id="publicEnrollmentForm" class="form-grid three">
+          <div class="form-group">
+            <label>Student ID</label>
+            <input id="enrollId" readonly />
+          </div>
+
+          <div class="form-group">
+            <label>First Name</label>
+            <input id="firstName" required />
+          </div>
+
+          <div class="form-group">
+            <label>Last Name</label>
+            <input id="lastName" required />
+          </div>
+
+          <div class="form-group">
+            <label>Email</label>
+            <input id="email" type="email" required />
+          </div>
+
+          <div class="form-group">
+            <label>Contact Number</label>
+            <input id="contact" required />
+          </div>
+
+          <div class="form-group">
+            <label>Program</label>
+            <select id="program">
+              <option>BS Computer Science</option>
+              <option>BS Information Technology</option>
+              <option>BS Business Administration</option>
+              <option>BS Education</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Year Level</label>
+            <select id="yearLevel">
+              <option>1st Year</option>
+              <option>2nd Year</option>
+              <option>3rd Year</option>
+              <option>4th Year</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Student Type</label>
+            <select id="studentType">
+              <option>Regular</option>
+              <option>Irregular</option>
+              <option>Transferee</option>
+              <option>Returnee</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label>Address</label>
+            <textarea id="address" required></textarea>
+          </div>
+
+          <div class="form-group full">
+            <button class="btn-primary" type="submit">
+              Submit Enrollment
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <div>
+          <b>Philippine Normal University</b>
+          <p class="muted small">Official channels and quick contacts.</p>
+        </div>
+
+        <!-- EDITED: Updated official PNU contact links. -->
+<div class="socials">
+  <a
+    href="https://www.facebook.com/pnusystem"
+    target="_blank"
+    title="Facebook"
+  >
+    f
+  </a>
+
+  <!-- EDITED: Opens Gmail compose/message window with PNU email as recipient. -->
+  <a
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=socmed@pnu.edu.ph"
+    target="_blank"
+    title="Email"
+  >
+    @
+  </a>
+
+  <!-- EDITED: Opens phone dialer when supported. -->
+  <a href="tel:253171768" title="Telephone No. 253171768">
+    ☎
+  </a>
+
+  <!-- EDITED: Opens PNU location in Google Maps. -->
+  <a
+    href="https://maps.app.goo.gl/AXv2mVLzSrT2GhzY8"
+    target="_blank"
+    title="Location"
+  >
+    ⌖
+  </a>
+</div>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/public.js"></script>
+  </body>
+</html>
